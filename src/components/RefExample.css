@@ -1,0 +1,101 @@
+.ref-example {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.ref-example h2 {
+  color: #667eea;
+  margin-bottom: 2rem;
+}
+
+.ref-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.ref-section h3 {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.ref-demo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ref-input {
+  padding: 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.ref-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.ref-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-ref {
+  padding: 0.5rem 1rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.btn-ref:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+}
+
+.ref-note {
+  color: #666;
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+.auto-focus-demo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ref-info {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f0f7ff;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.ref-info h3 {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.ref-info ul {
+  margin-left: 1.5rem;
+  line-height: 1.8;
+}
+
+.ref-info li {
+  margin: 0.5rem 0;
+}
+
+
+

@@ -1,0 +1,84 @@
+.counter-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.counter-container h2 {
+  color: #667eea;
+  margin-bottom: 2rem;
+}
+
+.counter-display {
+  margin: 2rem 0;
+}
+
+.count-value {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #667eea;
+  display: inline-block;
+  min-width: 120px;
+}
+
+.counter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.btn-increment {
+  background: #4caf50;
+  color: white;
+}
+
+.btn-increment:hover {
+  background: #45a049;
+  transform: translateY(-2px);
+}
+
+.btn-decrement {
+  background: #f44336;
+  color: white;
+}
+
+.btn-decrement:hover {
+  background: #da190b;
+  transform: translateY(-2px);
+}
+
+.btn-reset {
+  background: #ff9800;
+  color: white;
+}
+
+.btn-reset:hover {
+  background: #e68900;
+  transform: translateY(-2px);
+}
+
+.counter-info {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #eee;
+  color: #666;
+}
+
+.counter-info p {
+  margin: 0.5rem 0;
+}
+

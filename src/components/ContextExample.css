@@ -1,0 +1,136 @@
+.context-example {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.context-example h2 {
+  color: #667eea;
+  margin-bottom: 2rem;
+}
+
+.context-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.context-section h3 {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.theme-button {
+  margin-bottom: 1rem;
+}
+
+.btn-theme {
+  padding: 0.5rem 1rem;
+  border: 2px solid #667eea;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.btn-theme.light {
+  background: white;
+  color: #667eea;
+}
+
+.btn-theme.dark {
+  background: #333;
+  color: white;
+  border-color: #333;
+}
+
+.btn-theme:hover {
+  transform: translateY(-2px);
+}
+
+.theme-display {
+  padding: 1.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.theme-display.light {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.theme-display.dark {
+  background: #333;
+  color: white;
+}
+
+.user-info {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+}
+
+.user-info h3 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.user-info p {
+  margin: 0.5rem 0;
+}
+
+.btn-update {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-update:hover {
+  background: white;
+  color: #667eea;
+}
+
+.nested {
+  padding: 1rem;
+  background: white;
+  border-radius: 6px;
+  border: 2px dashed #ddd;
+}
+
+.nested h4 {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.context-info {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f0f7ff;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.context-info h3 {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.context-info ul {
+  margin-left: 1.5rem;
+  line-height: 1.8;
+}
+
+.context-info li {
+  margin: 0.5rem 0;
+}
+
+
+

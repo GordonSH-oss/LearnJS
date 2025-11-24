@@ -1,0 +1,147 @@
+.props-example {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.props-example h2 {
+  color: #667eea;
+  margin-bottom: 2rem;
+}
+
+.props-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.props-section h3 {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.props-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.input-group label {
+  min-width: 60px;
+  font-weight: 500;
+}
+
+.props-input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.props-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.user-card-props {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.user-card-props h3 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.user-card-props p {
+  margin: 0.5rem 0;
+}
+
+.btn-update {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-update:hover {
+  background: white;
+  color: #667eea;
+}
+
+.counter-props {
+  text-align: center;
+}
+
+.counter-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.btn-counter {
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+  border: 2px solid #667eea;
+  background: white;
+  color: #667eea;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-counter:hover {
+  background: #667eea;
+  color: white;
+}
+
+.count-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #667eea;
+  min-width: 60px;
+}
+
+.props-info {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f0f7ff;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.props-info h3 {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.props-info ul {
+  margin-left: 1.5rem;
+  line-height: 1.8;
+}
+
+.props-info li {
+  margin: 0.5rem 0;
+}
+
+
+
