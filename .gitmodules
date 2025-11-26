@@ -1,0 +1,6 @@
+[submodule ".cursor/rules/web"]
+	path = .cursor/rules/web
+	url = git@gitlab2.rongcloud.net:ic/cursor_rules/cursor_rules_web.git
+[submodule ".cursor/rules/docs"]
+	path = .cursor/rules/docs
+	url = git@gitlab2.rongcloud.net:ic/cursor_rules/cursor_rules_docs.git
