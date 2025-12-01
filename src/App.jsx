@@ -7,6 +7,8 @@ import FormExample from './components/FormExample'
 import RefExample from './components/RefExample'
 import ContextExample from './components/ContextExample'
 import CustomHookExample from './components/CustomHookExample'
+import ImageAnnotationExample from './components/ImageAnnotationExample'
+import ImageAnnotationEditorExample from './components/ImageAnnotationEditorExample'
 import './App.css'
 
 function App() {
@@ -71,6 +73,18 @@ function App() {
           >
             自定义 Hook
           </button>
+          <button 
+            onClick={() => setCurrentView('image-annotation')}
+            className={currentView === 'image-annotation' ? 'active' : ''}
+          >
+            图片标注
+          </button>
+          <button 
+            onClick={() => setCurrentView('image-annotation-editor')}
+            className={currentView === 'image-annotation-editor' ? 'active' : ''}
+          >
+            图片标注编辑器
+          </button>
         </nav>
       </header>
 
@@ -115,6 +129,10 @@ function App() {
                 <h3>🪝 自定义 Hook</h3>
                 <p>学习逻辑复用和代码组织</p>
               </div>
+              <div className="feature-card">
+                <h3>📝 图片标注</h3>
+                <p>在图片上添加箭头、文字和超链接</p>
+              </div>
             </div>
           </div>
         )}
@@ -127,6 +145,8 @@ function App() {
         {currentView === 'ref' && <RefExample />}
         {currentView === 'context' && <ContextExample />}
         {currentView === 'custom-hook' && <CustomHookExample />}
+        {currentView === 'image-annotation' && <ImageAnnotationExample />}
+        {currentView === 'image-annotation-editor' && <ImageAnnotationEditorExample />}
       </main>
     </div>
   )
