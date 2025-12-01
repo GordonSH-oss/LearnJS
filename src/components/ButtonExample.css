@@ -1,0 +1,67 @@
+.button-example {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.button-example h2 {
+  color: #333;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.example-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.example-section h3 {
+  color: #555;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.code-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #282c34;
+  border-radius: 8px;
+}
+
+.code-section h3 {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.code-block {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  padding: 1rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.custom-button {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+  transition: transform 0.2s ease;
+}
+
+.custom-button:hover {
+  transform: translateY(0);
+}
+
