@@ -9,6 +9,8 @@ import ContextExample from './components/ContextExample'
 import CustomHookExample from './components/CustomHookExample'
 import ImageAnnotationExample from './components/ImageAnnotationExample'
 import ImageAnnotationEditorExample from './components/ImageAnnotationEditorExample'
+import NextJsExamples from './components/NextJsExamples'
+import NextJsComparison from './components/NextJsComparison'
 import './App.css'
 
 function App() {
@@ -85,6 +87,18 @@ function App() {
           >
             图片标注编辑器
           </button>
+          <button 
+            onClick={() => setCurrentView('nextjs')}
+            className={currentView === 'nextjs' ? 'active' : ''}
+          >
+            Next.js 示例
+          </button>
+          <button 
+            onClick={() => setCurrentView('nextjs-comparison')}
+            className={currentView === 'nextjs-comparison' ? 'active' : ''}
+          >
+            React vs Next.js
+          </button>
         </nav>
       </header>
 
@@ -133,6 +147,14 @@ function App() {
                 <h3>📝 图片标注</h3>
                 <p>在图片上添加箭头、文字和超链接</p>
               </div>
+              <div className="feature-card">
+                <h3>🚀 Next.js 示例</h3>
+                <p>学习 Next.js 代码模式和最佳实践</p>
+              </div>
+              <div className="feature-card">
+                <h3>⚖️ React vs Next.js</h3>
+                <p>对比相同功能在两个框架中的实现</p>
+              </div>
             </div>
           </div>
         )}
@@ -147,6 +169,8 @@ function App() {
         {currentView === 'custom-hook' && <CustomHookExample />}
         {currentView === 'image-annotation' && <ImageAnnotationExample />}
         {currentView === 'image-annotation-editor' && <ImageAnnotationEditorExample />}
+        {currentView === 'nextjs' && <NextJsExamples />}
+        {currentView === 'nextjs-comparison' && <NextJsComparison />}
       </main>
     </div>
   )
